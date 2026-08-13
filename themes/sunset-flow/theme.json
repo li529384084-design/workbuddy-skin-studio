@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sunset-flow",
+  "name": "落日熔金",
+  "hero": "hero.jpg",
+  "colors": {
+    "accent": "#FF5A3C",
+    "secondary": "#FF8A5C",
+    "surface": "#FFF4EE",
+    "text": "#5C2217"
+  },
+  "copy": {
+    "brand": "SUNSET FLOW",
+    "headline": "把喜欢的光，留在工作台",
+    "tagline": "橙红渐变 · 落日余晖"
+  }
+}
